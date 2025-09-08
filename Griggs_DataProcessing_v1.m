@@ -1,5 +1,6 @@
 %% Calculation for experiments using the Griggs rig at Hiroshima University
 % Written by Keishi Okazaki @ Hiroshima University, 11/09/2023.
+% Original version of this script was used in Okazaki & Hirth, 2016 & 2019, and Okazaki et al., 2021.
 
 %published under CC licence 4.0
 %free to share and modify as long as source is cited.
